@@ -147,7 +147,7 @@ class asd extends StatelessWidget {
   @override
    Widget build(BuildContext context) {
      return Scaffold(
-      appBar: AppBar(//title: Text("صفحة التشفير"),),
+      appBar: AppBar(title: Text("صفحة التشفير"),),
 //       body: Center(child: Text(myHash,style: TextStyle(fontSize: 50,color: Colors.red),)),
 //     );
 //   }
