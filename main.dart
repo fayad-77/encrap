@@ -75,6 +75,7 @@ class asd extends StatelessWidget {
                 borderRadius: BorderRadius.circular(15),
               ),
               hintText: "ادخل كلمة المرو",
+              labelText: " كلمة المرور",
           )
           ],
         ),
