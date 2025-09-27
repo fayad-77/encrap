@@ -72,7 +72,7 @@ TextEditingController myController=TextEditingController();
             ),
 
             TextFormField(
-              controller:// myController,
+              controller: myController,
               decoration: InputDecoration(
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(15),
