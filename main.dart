@@ -23,7 +23,7 @@ class asd extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         leading: Icon(Icons.person),
-        title: Text("التشفير"),
+        title: Text("التشفير",style: TextStyle(fontSize: 20),),
       ),
     );
   }
