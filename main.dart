@@ -87,7 +87,7 @@ class asd extends StatelessWidget {
              height: 80,
              child: ListView.builder(
               shrinkWrap: true,
-            //   itemCount: 3,
+             itemCount: 3,
             //   scrollDirection: Axis.horizontal,
             //   itemBuilder: (c, index) {
             //     return Padding(
