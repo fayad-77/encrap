@@ -35,6 +35,7 @@ class asd extends StatelessWidget {
           Row(
             children: [
               Container(
+                alignment: Alignment.center,
                 width: 150,
                 height: 150,
                 color: Colors.blue,
