@@ -114,7 +114,7 @@ class asd extends StatelessWidget {
               ),
             ),
             SizedBox(
-            //   width: double.infinity,
+             width: double.infinity,
             //   child: MaterialButton(
             //     onPressed: () {
             //       var myValue = utf8.encode(myController.text);
