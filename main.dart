@@ -128,8 +128,8 @@ class asd extends StatelessWidget {
                 child: Text(
                   "تشفير",
                    style: TextStyle(
-            //         fontSize: 40,
-            //         fontWeight: FontWeight.bold,
+                    fontSize: 40,
+                     fontWeight: FontWeight.bold,
             //         color: Colors.white,
             //       ),
             //     ),
