@@ -131,13 +131,25 @@ class asd extends StatelessWidget {
                     fontSize: 40,
                      fontWeight: FontWeight.bold,
                      color: Colors.white,
-            //       ),
-            //     ),
-            //   ),
-            // ),
+                  ),
+                ),
+               ),
+             ),
           ],
         ),
       ),
     );
   }
 }
+ class ViewHash extends StatelessWidget {
+//   const ViewHash({super.key,required this.myHash});
+//   final String myHash;
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       appBar: AppBar(title: Text("صفحة التشفير"),),
+//       body: Center(child: Text(myHash,style: TextStyle(fontSize: 50,color: Colors.red),)),
+//     );
+//   }
+// }
+
