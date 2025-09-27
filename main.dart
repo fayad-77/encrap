@@ -38,15 +38,20 @@ class asd extends StatelessWidget {
                 alignment: Alignment.center,
                 width: 150,
                 height: 150,
-                decoration: BoxDecoration(borderRadius: BorderRadius.circular(15)),
-                color: Colors.blue,
+                decoration: BoxDecoration(
+                  color: Colors.blue,
+                    borderRadius: BorderRadius.circular(15)),
+
                 child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
               ),
               Container(
                 alignment: Alignment.center,
                 width: 150,
                 height: 150,
-                color: Colors.black,
+                decoration: BoxDecoration(
+                    color: Colors.black,
+                    borderRadius: BorderRadius.circular(15)),
+
                 child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
               )
             ],
