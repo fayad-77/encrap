@@ -77,6 +77,7 @@ class asd extends StatelessWidget {
               hintText: "ادخل كلمة المرو",
               labelText: " كلمة المرور",
               prefixIcon: Icon(Icons.label),
+              suffixIcon: Icon(Icons.remove_red_eye),
           )
           ],
         ),
