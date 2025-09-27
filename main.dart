@@ -69,7 +69,11 @@ class asd extends StatelessWidget {
 
               ],
             ),
-          TextFormField()
+          TextFormField(
+            decoration: InputDecoration(
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(15),
+          )
           ],
         ),
       )
