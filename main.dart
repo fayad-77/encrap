@@ -22,6 +22,7 @@ class asd extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        backgroundColor: Colors.red,
         leading: Icon(Icons.person),
         title: Text("التشفير",style: TextStyle(fontSize: 20),),
       ),
