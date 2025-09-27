@@ -126,8 +126,8 @@ class asd extends StatelessWidget {
                  ),
                 color: Colors.blue,
                 child: Text(
-            //       "تشفير",
-            //       style: TextStyle(
+                  "تشفير",
+                   style: TextStyle(
             //         fontSize: 40,
             //         fontWeight: FontWeight.bold,
             //         color: Colors.white,
