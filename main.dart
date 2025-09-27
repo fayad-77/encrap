@@ -70,6 +70,7 @@ class asd extends StatelessWidget {
             ),
 
             TextFormField(
+              controller: myController,
               decoration: InputDecoration(
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(15),
@@ -85,14 +86,15 @@ class asd extends StatelessWidget {
              height: 80,
              child: ListView.builder(
               shrinkWrap: true,
-             itemCount: 3,
+             itemCount: 10,
              scrollDirection: Axis.horizontal,
               itemBuilder: (c, index) {
                return Padding(
                  padding: EdgeInsets.all(5),
                  child: Container(
                    width: 100,
-                     height: 60,
+                   //padding: EdgeInsets.all(5),
+                   margin: EdgeInsets.all(5),
 
                      decoration: BoxDecoration(
                        color: Colors.blue,
