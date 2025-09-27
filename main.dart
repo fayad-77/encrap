@@ -53,7 +53,7 @@ class asd extends StatelessWidget {
                     child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
                   ),
                 ),
-                Expanded(
+                Expanded(flex: 5,
                   child: Container(
                     alignment: Alignment.center,
                     width: 150,
