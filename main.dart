@@ -33,6 +33,7 @@ class asd extends StatelessWidget {
       body: Container(
         width: 150,
         height: 150,
+        color: Colors.blue,
       ),
     );
   }
