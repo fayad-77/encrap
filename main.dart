@@ -119,7 +119,7 @@ TextEditingController myController=TextEditingController();
              width: double.infinity,
              child: MaterialButton(
                 onPressed: () {
-                  var myValue = utf8.encode(//myController.text);
+                  var myValue = utf8.encode(myController.text);
                   var myHash =  sha1.convert(myValue);
                   print("My  Hash :=>>$myHash");
                  Navigator.push(context, MaterialPageRoute(builder: (contect)=>ViewHash(myHash:myHash.toString() )));
