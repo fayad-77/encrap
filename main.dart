@@ -89,8 +89,8 @@ class asd extends StatelessWidget {
               shrinkWrap: true,
              itemCount: 3,
              scrollDirection: Axis.horizontal,
-            //   itemBuilder: (c, index) {
-            //     return Padding(
+              itemBuilder: (c, index) {
+               return Padding(
             //       padding: EdgeInsets.all(5),
             //       child: Container(
             //         width: 100,
