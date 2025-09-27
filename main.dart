@@ -125,7 +125,7 @@ class asd extends StatelessWidget {
                   borderRadius: BorderRadius.circular(15),
                  ),
                 color: Colors.blue,
-            //     child: Text(
+                child: Text(
             //       "تشفير",
             //       style: TextStyle(
             //         fontSize: 40,
