@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -18,8 +20,8 @@ class MyApp extends StatelessWidget {
 }
 
 class asd extends StatelessWidget {
-  const asd({super.key});
-
+   asd({super.key});
+TextEditingController myController=TextEditingController();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -70,7 +72,7 @@ class asd extends StatelessWidget {
             ),
 
             TextFormField(
-              controller: myController,
+              controller:// myController,
               decoration: InputDecoration(
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(15),
@@ -117,8 +119,9 @@ class asd extends StatelessWidget {
              width: double.infinity,
              child: MaterialButton(
                 onPressed: () {
-                  var myValue = utf8.encode(myController.text);
-                  var myHash = sha1.convert(myValue);
+                  var myValue = utf8.encode(//myController.text);
+                  var myHash =  sha1.convert(myValue);
+                  print("My  Hash :=>>$myHash");
                  Navigator.push(context, MaterialPageRoute(builder: (contect)=>ViewHash(myHash:myHash.toString() )));
                 },
                shape: RoundedRectangleBorder(
@@ -150,6 +153,6 @@ class asd extends StatelessWidget {
       appBar: AppBar(title: Text("صفحة التشفير"),),
        body: Center(child: Text(myHash,style: TextStyle(fontSize: 50,color: Colors.red),)),
      );
-//   }
-// }
+  }
+ }
 
