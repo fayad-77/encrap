@@ -52,15 +52,17 @@ class asd extends StatelessWidget {
                     child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
                   ),
                 ),
-                Container(
-                  alignment: Alignment.center,
-                  width: 150,
-                  height: 150,
-                  decoration: BoxDecoration(
-                      color: Colors.black,
-                      borderRadius: BorderRadius.circular(15)),
+                Expanded(
+                  child: Container(
+                    alignment: Alignment.center,
+                    width: 150,
+                    height: 150,
+                    decoration: BoxDecoration(
+                        color: Colors.black,
+                        borderRadius: BorderRadius.circular(15)),
 
-                  child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
+                    child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
+                  ),
                 )
               ],
             )
