@@ -122,7 +122,7 @@ class asd extends StatelessWidget {
                  Navigator.push(context, MaterialPageRoute(builder: (contect)=>ViewHash(myHash:myHash.toString() )));
                 },
                shape: RoundedRectangleBorder(
-            //       borderRadius: BorderRadius.circular(15),
+                  borderRadius: BorderRadius.circular(15),
             //     ),
             //     color: Colors.blue,
             //     child: Text(
