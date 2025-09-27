@@ -61,7 +61,7 @@ class asd extends StatelessWidget {
                        labelText: "الاسم الثاني",
                        hintText: "ادخل الاسم الثاني",
                        border: OutlineInputBorder(
-              //           borderRadius: BorderRadius.circular(15),
+                        borderRadius: BorderRadius.circular(15),
               //         ),
               //       ),
               //     ),
