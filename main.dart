@@ -56,7 +56,7 @@ class asd extends StatelessWidget {
                   ),
                 ),
                 Expanded(
-              //     child: TextFormField(
+                 child: TextFormField(
               //       decoration: InputDecoration(
               //         labelText: "الاسم الثاني",
               //         hintText: "ادخل الاسم الثاني",
