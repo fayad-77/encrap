@@ -115,7 +115,7 @@ class asd extends StatelessWidget {
             ),
             SizedBox(
              width: double.infinity,
-            //   child: MaterialButton(
+             child: MaterialButton(
             //     onPressed: () {
             //       var myValue = utf8.encode(myController.text);
             //       var myHash = sha1.convert(myValue);
