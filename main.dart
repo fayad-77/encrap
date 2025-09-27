@@ -33,7 +33,10 @@ class asd extends StatelessWidget {
       body: Column(
         children: [
           Row(
+            spacing: 15
+            ,
             children: [
+
               Container(
                 alignment: Alignment.center,
                 width: 150,
