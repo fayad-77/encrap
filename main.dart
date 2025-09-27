@@ -30,36 +30,42 @@ class asd extends StatelessWidget {
         leading: Icon(Icons.person),
         title: Text("التشفير",style: TextStyle(fontSize: 20),),
       ),
-      body: Column(
-        children: [
-          Row(
-            spacing: 15
-            ,
-            children: [
+      body: Padding(
+        padding:  EdgeInsets.all(8.0),
+        child: Column(
+          children: [
+            Row(
+              spacing: 70
 
-              Container(
-                alignment: Alignment.center,
-                width: 150,
-                height: 150,
-                decoration: BoxDecoration(
-                  color: Colors.blue,
-                    borderRadius: BorderRadius.circular(15)),
+              ,
+              children: [
 
-                child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
-              ),
-              Container(
-                alignment: Alignment.center,
-                width: 150,
-                height: 150,
-                decoration: BoxDecoration(
-                    color: Colors.black,
-                    borderRadius: BorderRadius.circular(15)),
+                Expanded(
+                  child: Container(
+                    alignment: Alignment.center,
+                    width: 150,
+                    height: 150,
+                    decoration: BoxDecoration(
+                      color: Colors.blue,
+                        borderRadius: BorderRadius.circular(15)),
 
-                child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
-              )
-            ],
-          )
-        ],
+                    child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
+                  ),
+                ),
+                Container(
+                  alignment: Alignment.center,
+                  width: 150,
+                  height: 150,
+                  decoration: BoxDecoration(
+                      color: Colors.black,
+                      borderRadius: BorderRadius.circular(15)),
+
+                  child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
+                )
+              ],
+            )
+          ],
+        ),
       )
 
     );
