@@ -31,11 +31,16 @@ class asd extends StatelessWidget {
         title: Text("التشفير",style: TextStyle(fontSize: 20),),
       ),
       body: Column(
-        // children: [
+        children: [
           Row(
-        //     children: [
-        //
-        //     ],
+            children: [
+              Container(
+                width: 150,
+                height: 150,
+                color: Colors.blue,
+              ),
+              Container()
+            ],
           )
         ],
       )
