@@ -40,6 +40,7 @@ class asd extends StatelessWidget {
                 color: Colors.blue,
               ),
               Container(
+                alignment: Alignment.center,
                 width: 150,
                 height: 150,
                 color: Colors.black,
