@@ -15,11 +15,11 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-// class asd extends StatelessWidget {
-//   const asd({super.key});
-//
-//   @override
-//   Widget build(BuildContext context) {
-//     return const Placeholder();
-//   }
-// }
+class asd extends StatelessWidget {
+  const asd({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
+  }
+}
