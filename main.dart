@@ -30,11 +30,16 @@ class asd extends StatelessWidget {
         leading: Icon(Icons.person),
         title: Text("التشفير",style: TextStyle(fontSize: 20),),
       ),
-      body: Container(
-        width: 150,
-        height: 150,
-        color: Colors.blue,
-      ),
+      body: Column(
+        // children: [
+        //   Row(
+        //     children: [
+        //
+        //     ],
+          )
+        ],
+      )
+
     );
   }
 }
