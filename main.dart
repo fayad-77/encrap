@@ -53,7 +53,8 @@ class asd extends StatelessWidget {
                     child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
                   ),
                 ),
-                Expanded(flex: 5,
+                Expanded(
+                  flex: 2,
                   child: Container(
                     alignment: Alignment.center,
                     width: 150,
@@ -64,9 +65,11 @@ class asd extends StatelessWidget {
 
                     child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
                   ),
-                )
+                ),
+
               ],
-            )
+            ),
+          TextFormField()
           ],
         ),
       )
