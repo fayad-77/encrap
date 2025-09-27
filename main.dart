@@ -57,8 +57,8 @@ class asd extends StatelessWidget {
                 ),
                 Expanded(
                  child: TextFormField(
-              //       decoration: InputDecoration(
-              //         labelText: "الاسم الثاني",
+                  decoration: InputDecoration(
+                       labelText: "الاسم الثاني",
               //         hintText: "ادخل الاسم الثاني",
               //         border: OutlineInputBorder(
               //           borderRadius: BorderRadius.circular(15),
