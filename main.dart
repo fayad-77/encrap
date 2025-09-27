@@ -43,7 +43,7 @@ class asd extends StatelessWidget {
                 width: 150,
                 height: 150,
                 color: Colors.black,
-                child: Text("الاسم الاول"),
+                child: Text("الاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
               )
             ],
           )
