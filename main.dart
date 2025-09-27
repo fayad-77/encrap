@@ -41,6 +41,7 @@ class asd extends StatelessWidget {
               children: [
 
                 Expanded(
+                  flex: 2,
                   child: Container(
                     alignment: Alignment.center,
                     width: 150,
