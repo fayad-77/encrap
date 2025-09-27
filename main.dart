@@ -39,7 +39,7 @@ class asd extends StatelessWidget {
                 width: 150,
                 height: 150,
                 color: Colors.blue,
-                child: Text("لاسم الاول"),
+                child: Text("لاسم الاول",style: TextStyle(fontSize: 20,color: Colors.white),),
               ),
               Container(
                 alignment: Alignment.center,
