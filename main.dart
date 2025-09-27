@@ -95,12 +95,13 @@ class asd extends StatelessWidget {
                  child: Container(
                    width: 100,
                      height: 60,
-            //
-            //         decoration: BoxDecoration(
-            //           color: Colors.blue,
-            //           borderRadius: BorderRadius.circular(15),
-            //         ),
-            //         alignment: Alignment.center,
+
+                     decoration: BoxDecoration(
+                       color: Colors.blue,
+                      borderRadius: BorderRadius.circular(15),
+                   ),
+                     alignment: Alignment.center,
+
             //         child: Text("SH-1", style: TextStyle(fontSize: 15)),
             //       ),
             //     );
