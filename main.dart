@@ -93,7 +93,7 @@ class asd extends StatelessWidget {
                  padding: EdgeInsets.all(5),
                  child: Container(
                    width: 100,
-                   //padding: EdgeInsets.all(5),
+                   padding: EdgeInsets.all(5),
                    margin: EdgeInsets.all(5),
 
                      decoration: BoxDecoration(
