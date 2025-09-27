@@ -37,8 +37,8 @@ class asd extends StatelessWidget {
               children: [
 
                 Expanded(
-                  // child: TextFormField(
-                  //   keyboardType: TextInputType.name,
+                  child: TextFormField(
+                  keyboardType: TextInputType.name,
                   //   inputFormatters: [
                   //     FilteringTextInputFormatter(
                   //       RegExp('[A-Za-z]'),
