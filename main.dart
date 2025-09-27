@@ -39,8 +39,8 @@ class asd extends StatelessWidget {
                 Expanded(
                   child: TextFormField(
                   keyboardType: TextInputType.name,
-                  //   inputFormatters: [
-                  //     FilteringTextInputFormatter(
+                    inputFormatters: [
+                     // FilteringTextInputFormatter(
                   //       RegExp('[A-Za-z]'),
                   //       allow: true,
                   //     ),
