@@ -149,7 +149,7 @@ class asd extends StatelessWidget {
      return Scaffold(
       appBar: AppBar(title: Text("صفحة التشفير"),),
        body: Center(child: Text(myHash,style: TextStyle(fontSize: 50,color: Colors.red),)),
-//     );
+     );
 //   }
 // }
 
