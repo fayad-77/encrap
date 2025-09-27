@@ -116,8 +116,8 @@ class asd extends StatelessWidget {
             SizedBox(
              width: double.infinity,
              child: MaterialButton(
-            //     onPressed: () {
-            //       var myValue = utf8.encode(myController.text);
+                onPressed: () {
+                  var myValue = utf8.encode(myController.text);
             //       var myHash = sha1.convert(myValue);
             //       Navigator.push(context, MaterialPageRoute(builder: (contect)=>ViewHash(myHash:myHash.toString() )));
             //     },
