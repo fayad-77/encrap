@@ -42,6 +42,7 @@ class asd extends StatelessWidget {
               Container(
                 width: 150,
                 height: 150,
+                color: Colors.black,
               )
             ],
           )
