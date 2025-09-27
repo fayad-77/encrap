@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 void main() {
   runApp(MyApp());
@@ -34,37 +35,34 @@ class asd extends StatelessWidget {
             Row(
               spacing: 70,
               children: [
-                Expanded(
-                  flex: 2,
-                  child: Container(
-                    alignment: Alignment.center,
-                    width: 150,
-                    height: 150,
-                    decoration: BoxDecoration(
-                      color: Colors.blue,
-                      borderRadius: BorderRadius.circular(15),
-                    ),
 
-                    child: Text(
-                      "لاسم الاول",
-                      style: TextStyle(fontSize: 20, color: Colors.white),
+                Expanded(
+                  // child: TextFormField(
+                  //   keyboardType: TextInputType.name,
+                  //   inputFormatters: [
+                  //     FilteringTextInputFormatter(
+                  //       RegExp('[A-Za-z]'),
+                  //       allow: true,
+                  //     ),
+                  //   ],
+                  //   decoration: InputDecoration(
+                  //     labelText: "الاسم الاول",
+                  //     hintText: "ادخل الاسم الاول",
+                  //     prefixIcon: Icon(Icons.person),
+                  //     border: OutlineInputBorder(
+                  //       borderRadius: BorderRadius.circular(15),
+                      ),
                     ),
                   ),
                 ),
-                Expanded(
-                  flex: 2,
-                  child: Container(
-                    alignment: Alignment.center,
-                    width: 150,
-                    height: 150,
-                    decoration: BoxDecoration(
-                      color: Colors.black,
-                      borderRadius: BorderRadius.circular(15),
-                    ),
-
-                    child: Text(
-                      "الاسم الاول",
-                      style: TextStyle(fontSize: 20, color: Colors.white),
+             //   Expanded(
+                  child: TextFormField(
+                    decoration: InputDecoration(
+                      labelText: "الاسم الثاني",
+                      hintText: "ادخل الاسم الثاني",
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(15),
+                      ),
                     ),
                   ),
                 ),
@@ -101,12 +99,11 @@ class asd extends StatelessWidget {
                       borderRadius: BorderRadius.circular(15),
                    ),
                      alignment: Alignment.center,
-
-                    child: Text("SH-1", style: TextStyle(fontSize: 15)),
-            //       ),
-            //     );
-            //   },
-            // ),
+                     child: Text("SH-1", style: TextStyle(fontSize: 15)),
+                  ),
+                 );
+               },
+             ),
           ),
           ],
         ),
