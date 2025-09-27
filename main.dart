@@ -142,8 +142,8 @@ class asd extends StatelessWidget {
   }
 }
  class ViewHash extends StatelessWidget {
-//   const ViewHash({super.key,required this.myHash});
-//   final String myHash;
+   const ViewHash({super.key,required this.myHash});
+   final String myHash;
 //   @override
 //   Widget build(BuildContext context) {
 //     return Scaffold(
