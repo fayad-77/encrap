@@ -73,6 +73,8 @@ class asd extends StatelessWidget {
             decoration: InputDecoration(
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(15),
+              ),
+              hintText: "ادخل كلمة المرو",
           )
           ],
         ),
