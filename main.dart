@@ -11,7 +11,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: asd(),
+      home: Directionality(
+        textDirection: TextDirection.rtl,
+        child: asd(),
+      ),
     );
   }
 }
@@ -22,6 +25,7 @@ class asd extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+
         backgroundColor: Colors.red,
         leading: Icon(Icons.person),
         title: Text("التشفير",style: TextStyle(fontSize: 20),),
