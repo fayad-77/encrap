@@ -118,10 +118,10 @@ class asd extends StatelessWidget {
              child: MaterialButton(
                 onPressed: () {
                   var myValue = utf8.encode(myController.text);
-            //       var myHash = sha1.convert(myValue);
-            //       Navigator.push(context, MaterialPageRoute(builder: (contect)=>ViewHash(myHash:myHash.toString() )));
-            //     },
-            //     shape: RoundedRectangleBorder(
+                  var myHash = sha1.convert(myValue);
+                 Navigator.push(context, MaterialPageRoute(builder: (contect)=>ViewHash(myHash:myHash.toString() )));
+                },
+               shape: RoundedRectangleBorder(
             //       borderRadius: BorderRadius.circular(15),
             //     ),
             //     color: Colors.blue,
