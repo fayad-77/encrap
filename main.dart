@@ -42,31 +42,31 @@ class asd extends StatelessWidget {
                     inputFormatters: [
                       FilteringTextInputFormatter(
                         RegExp('[A-Za-z]'),
-                  //       allow: true,
-                  //     ),
-                  //   ],
-                  //   decoration: InputDecoration(
-                  //     labelText: "الاسم الاول",
-                  //     hintText: "ادخل الاسم الاول",
-                  //     prefixIcon: Icon(Icons.person),
-                  //     border: OutlineInputBorder(
-                  //       borderRadius: BorderRadius.circular(15),
+                        allow: true,
                       ),
-                    ),
-                  ),
-                ),
-             //   Expanded(
-                  child: TextFormField(
+                     ],
                     decoration: InputDecoration(
-                      labelText: "الاسم الثاني",
-                      hintText: "ادخل الاسم الثاني",
-                      border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(15),
+                     labelText: "الاسم الاول",
+                       hintText: "ادخل الاسم الاول",
+                       prefixIcon: Icon(Icons.person),
+                       border: OutlineInputBorder(
+                         borderRadius: BorderRadius.circular(15),
                       ),
                     ),
                   ),
                 ),
-              ],
+                Expanded(
+              //     child: TextFormField(
+              //       decoration: InputDecoration(
+              //         labelText: "الاسم الثاني",
+              //         hintText: "ادخل الاسم الثاني",
+              //         border: OutlineInputBorder(
+              //           borderRadius: BorderRadius.circular(15),
+              //         ),
+              //       ),
+              //     ),
+              //   ),
+              // ],
             ),
 
             TextFormField(
