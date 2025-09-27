@@ -30,43 +30,43 @@ class asd extends StatelessWidget {
       ),
       body: Padding(
         padding: EdgeInsets.all(8.0),
-        child: Column(spacing: 15,
+        child: Column(
+          spacing: 15,
           children: [
             Row(
               spacing: 70,
               children: [
-
                 Expanded(
                   child: TextFormField(
-                  keyboardType: TextInputType.name,
+                    keyboardType: TextInputType.name,
                     inputFormatters: [
                       FilteringTextInputFormatter(
                         RegExp('[A-Za-z]'),
                         allow: true,
                       ),
-                     ],
+                    ],
                     decoration: InputDecoration(
-                     labelText: "الاسم الاول",
-                       hintText: "ادخل الاسم الاول",
-                       prefixIcon: Icon(Icons.person),
-                       border: OutlineInputBorder(
-                         borderRadius: BorderRadius.circular(15),
+                      labelText: "الاسم الاول",
+                      hintText: "ادخل الاسم الاول",
+                      prefixIcon: Icon(Icons.person),
+                      border: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(15),
                       ),
                     ),
                   ),
                 ),
                 Expanded(
-                 child: TextFormField(
-                  decoration: InputDecoration(
-                       labelText: "الاسم الثاني",
-                       hintText: "ادخل الاسم الثاني",
-                       border: OutlineInputBorder(
+                  child: TextFormField(
+                    decoration: InputDecoration(
+                      labelText: "الاسم الثاني",
+                      hintText: "ادخل الاسم الثاني",
+                      border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(15),
                       ),
-                     ),
-                   ),
+                    ),
+                  ),
                 ),
-               ],
+              ],
             ),
 
             TextFormField(
@@ -82,31 +82,37 @@ class asd extends StatelessWidget {
               ),
             ),
 
-          SizedBox(
-             height: 80,
-             child: ListView.builder(
-              shrinkWrap: true,
-             itemCount: 10,
-             scrollDirection: Axis.horizontal,
-              itemBuilder: (c, index) {
-               return Padding(
-                 padding: EdgeInsets.all(5),
-                 child: Container(
-                   width: 100,
-                   padding: EdgeInsets.all(5),
-                   margin: EdgeInsets.all(5),
+            SizedBox(
+              height: 80,
+              child: ListView.builder(
+                shrinkWrap: true,
+                itemCount: 10,
+                scrollDirection: Axis.horizontal,
+                itemBuilder: (c, index) {
+                  return Padding(
+                    padding: EdgeInsets.all(5),
+                    child: Container(
+                      width: 100,
+                      padding: EdgeInsets.all(5),
+                      margin: EdgeInsets.all(5),
 
-                     decoration: BoxDecoration(
-                       color: Colors.blue,
-                      borderRadius: BorderRadius.circular(15),
-                   ),
-                     alignment: Alignment.center,
-                     child: Text("SH-1", style: TextStyle(fontSize: 15)),
-                  ),
-                 );
-               },
-             ),
-          ),
+                      decoration: BoxDecoration(
+                        color: Colors.blue,
+                        borderRadius: BorderRadius.circular(15),
+                      ),
+                      alignment: Alignment.center,
+                      child: Text(
+                        "SH-1",
+                        style: TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
           ],
         ),
       ),
